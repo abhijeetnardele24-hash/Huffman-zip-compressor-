@@ -1,0 +1,5 @@
+Data structures become easier to understand when the implementation is concrete.
+This sample file gives the compressor enough repeated symbols to produce a visible result.
+Huffman coding shortens common symbols, while the splay tree keeps hot lookups near the root.
+The later Qt visualizer will replay every merge step from this data.
+

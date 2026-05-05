@@ -1,0 +1,2 @@
+HuffZip Pro starts with a custom Huffman tree and a splay tree lookup table.
+

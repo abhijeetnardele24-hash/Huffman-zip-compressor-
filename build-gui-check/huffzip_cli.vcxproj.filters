@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{FDA2C8F2-A1F1-3692-B579-137944C4EDBF}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

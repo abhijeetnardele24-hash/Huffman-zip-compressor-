@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\build-cli\_deps\googletest-subbuild\CMakeFiles\01dc0da9b9bad08a2fcba1b0177a67ed\googletest-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\build-cli\_deps\googletest-subbuild\CMakeFiles\01dc0da9b9bad08a2fcba1b0177a67ed\googletest-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\build-cli\_deps\googletest-subbuild\CMakeFiles\01dc0da9b9bad08a2fcba1b0177a67ed\googletest-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\build-cli\_deps\googletest-subbuild\CMakeFiles\01dc0da9b9bad08a2fcba1b0177a67ed\googletest-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\build-cli\_deps\googletest-subbuild\CMakeFiles\01dc0da9b9bad08a2fcba1b0177a67ed\googletest-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\build-cli\_deps\googletest-subbuild\CMakeFiles\01dc0da9b9bad08a2fcba1b0177a67ed\googletest-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\build-cli\_deps\googletest-subbuild\CMakeFiles\01dc0da9b9bad08a2fcba1b0177a67ed\googletest-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\build-cli\_deps\googletest-subbuild\CMakeFiles\01dc0da9b9bad08a2fcba1b0177a67ed\googletest-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\build-cli\_deps\googletest-subbuild\CMakeFiles\e68e1e388327c02f3871d886008bbb19\googletest-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\build-cli\_deps\googletest-subbuild\CMakeFiles\f2250933c3bf4a94ca85b95e270bddf0\googletest-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\build-cli\_deps\googletest-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\build-cli\_deps\googletest-subbuild\CMakeFiles\googletest-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{0A66DF96-C248-35B8-9067-5C6D1E5BDE5E}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

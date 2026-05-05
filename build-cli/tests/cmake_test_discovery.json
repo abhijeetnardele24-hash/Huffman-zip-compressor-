@@ -1,0 +1,96 @@
+{
+  "tests": 12,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "MinHeapTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "ExtractsNodesInAscendingFrequencyOrder",
+          "file": "C:\\Users\\Abhijeet Nardele\\OneDrive\\Desktop\\COURSE PROJECTS\\DS CP\\tests\\test_minheap.cpp",
+          "line": 15
+        },
+        {
+          "name": "TieBreaksByNodeIdForDeterministicOrdering",
+          "file": "C:\\Users\\Abhijeet Nardele\\OneDrive\\Desktop\\COURSE PROJECTS\\DS CP\\tests\\test_minheap.cpp",
+          "line": 30
+        },
+        {
+          "name": "ExtractMinThrowsOnEmptyHeap",
+          "file": "C:\\Users\\Abhijeet Nardele\\OneDrive\\Desktop\\COURSE PROJECTS\\DS CP\\tests\\test_minheap.cpp",
+          "line": 45
+        }
+      ]
+    },
+    {
+      "name": "HuffmanTreeTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "HandlesSingleCharacterInput",
+          "file": "C:\\Users\\Abhijeet Nardele\\OneDrive\\Desktop\\COURSE PROJECTS\\DS CP\\tests\\test_huffmantree.cpp",
+          "line": 20
+        },
+        {
+          "name": "RoundTripsKnownText",
+          "file": "C:\\Users\\Abhijeet Nardele\\OneDrive\\Desktop\\COURSE PROJECTS\\DS CP\\tests\\test_huffmantree.cpp",
+          "line": 33
+        },
+        {
+          "name": "EmptyFrequencyTableProducesEmptyTree",
+          "file": "C:\\Users\\Abhijeet Nardele\\OneDrive\\Desktop\\COURSE PROJECTS\\DS CP\\tests\\test_huffmantree.cpp",
+          "line": 49
+        }
+      ]
+    },
+    {
+      "name": "SplayTreeTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "InsertAndSearchReturnsStoredValue",
+          "file": "C:\\Users\\Abhijeet Nardele\\OneDrive\\Desktop\\COURSE PROJECTS\\DS CP\\tests\\test_splaytree.cpp",
+          "line": 5
+        },
+        {
+          "name": "RepeatedSearchKeepsHotKeyAtRoot",
+          "file": "C:\\Users\\Abhijeet Nardele\\OneDrive\\Desktop\\COURSE PROJECTS\\DS CP\\tests\\test_splaytree.cpp",
+          "line": 15
+        },
+        {
+          "name": "MissingSearchReturnsEmptyString",
+          "file": "C:\\Users\\Abhijeet Nardele\\OneDrive\\Desktop\\COURSE PROJECTS\\DS CP\\tests\\test_splaytree.cpp",
+          "line": 28
+        }
+      ]
+    },
+    {
+      "name": "RleCodecTest",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "RoundTripsRepeatedInput",
+          "file": "C:\\Users\\Abhijeet Nardele\\OneDrive\\Desktop\\COURSE PROJECTS\\DS CP\\tests\\test_rlecodec.cpp",
+          "line": 7
+        },
+        {
+          "name": "HandlesLongRunsBySplittingThem",
+          "file": "C:\\Users\\Abhijeet Nardele\\OneDrive\\Desktop\\COURSE PROJECTS\\DS CP\\tests\\test_rlecodec.cpp",
+          "line": 15
+        }
+      ]
+    },
+    {
+      "name": "CompressionControllerTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "CompressesAndDecompressesRoundTrip",
+          "file": "C:\\Users\\Abhijeet Nardele\\OneDrive\\Desktop\\COURSE PROJECTS\\DS CP\\tests\\test_compressioncontroller.cpp",
+          "line": 12
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+^C:\USERS\ABHIJEET NARDELE\ONEDRIVE\DESKTOP\COURSE PROJECTS\DS CP\BUILD-GUI-CHECK\CMAKEFILES\6F7B7FD8C67EFDC5B2AB2C49EED49EDC\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Abhijeet Nardele/OneDrive/Desktop/COURSE PROJECTS/DS CP" "-BC:/Users/Abhijeet Nardele/OneDrive/Desktop/COURSE PROJECTS/DS CP/build-gui-check" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/Abhijeet Nardele/OneDrive/Desktop/COURSE PROJECTS/DS CP/build-gui-check/HuffZipPro.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,24 @@
+^C:\USERS\ABHIJEET NARDELE\ONEDRIVE\DESKTOP\COURSE PROJECTS\DS CP\BUILD-GUI-CHECK\CMAKEFILES\5DAE103513CA615477BB7A400298643C\QRC_GUI_RESOURCES.CPP.RULE
+setlocal
+cd "C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\build-gui-check"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_autorcc "C:/Users/Abhijeet Nardele/OneDrive/Desktop/COURSE PROJECTS/DS CP/build-gui-check/CMakeFiles/huffzip_gui_autogen.dir/AutoRcc_gui_resources_MXUWEOXILK_Info.json" Release
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ABHIJEET NARDELE\ONEDRIVE\DESKTOP\COURSE PROJECTS\DS CP\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Abhijeet Nardele/OneDrive/Desktop/COURSE PROJECTS/DS CP" "-BC:/Users/Abhijeet Nardele/OneDrive/Desktop/COURSE PROJECTS/DS CP/build-gui-check" --check-stamp-file "C:/Users/Abhijeet Nardele/OneDrive/Desktop/COURSE PROJECTS/DS CP/build-gui-check/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

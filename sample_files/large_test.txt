@@ -1,0 +1,7 @@
+HuffZip Pro is designed as both a working file compressor and an educational tool.
+The core engine in this repository already builds a frequency table, constructs a custom min heap,
+creates a deterministic Huffman tree, records merge steps, and uses a custom splay tree for code lookup.
+Once the Qt layer is added, the merge history will drive a visual tree animation so the user can step
+through the entire build process. This larger sample file exists to give the CLI and tests something
+more realistic to operate on while the GUI is still being built.
+

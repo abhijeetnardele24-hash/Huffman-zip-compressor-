@@ -1,0 +1,62 @@
+MSBuild version 17.14.40+3e7442088 for .NET Framework
+
+MSBuild version 17.14.40+3e7442088 for .NET Framework
+
+  1>Checking Build System
+  Building Custom Rule C:/Users/Abhijeet Nardele/OneDrive/Desktop/COURSE PROJECTS/DS CP/CMakeLists.txt
+  CodeTrie.cpp
+  MinHeap.cpp
+  HuffmanTree.cpp
+  SplayTree.cpp
+  FileHandler.cpp
+  RleCodec.cpp
+  CompressionController.cpp
+  Generating Code...
+  huffzip_core.vcxproj -> C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\build-gui-check\Release\huffzip_core.lib
+  Building Custom Rule C:/Users/Abhijeet Nardele/OneDrive/Desktop/COURSE PROJECTS/DS CP/CMakeLists.txt
+  main.cpp
+  huffzip_cli.vcxproj -> C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\build-gui-check\Release\huffzip_cli.exe
+  Automatic MOC and UIC for target huffzip_gui
+  1>Automatic RCC for src/gui/gui_resources.qrc
+  Building Custom Rule C:/Users/Abhijeet Nardele/OneDrive/Desktop/COURSE PROJECTS/DS CP/CMakeLists.txt
+  gui_main.cpp
+  MainWindow.cpp
+C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\src\gui\EncodingVisualizerWidget.h(16,7): warning C4099: 'CodeTableEntry': type name first seen using 'struct' now seen using 'class' [C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\build-gui-check\huffzip_gui.vcxproj]
+  (compiling source file '../src/gui/MainWindow.cpp')
+      C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\src\controller\CompressionController.h(13,8):
+      see declaration of 'CodeTableEntry'
+  
+C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\src\gui\EncodingVisualizerWidget.h(37,61): warning C4099: 'CodeTableEntry': type name first seen using 'struct' now seen using 'class' [C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\build-gui-check\huffzip_gui.vcxproj]
+  (compiling source file '../src/gui/MainWindow.cpp')
+      C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\src\controller\CompressionController.h(13,8):
+      see declaration of 'CodeTableEntry'
+  
+  FilePanel.cpp
+  StatsPanel.cpp
+  CodeTableWidget.cpp
+  RatioChartWidget.cpp
+  HistoryPanel.cpp
+  StepControlPanel.cpp
+  TreeVisualizerWidget.cpp
+  AnimationEngine.cpp
+  EncodingVisualizerWidget.cpp
+C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\src\controller\CompressionController.h(13,8): warning C4099: 'CodeTableEntry': type name first seen using 'class' now seen using 'struct' [C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\build-gui-check\huffzip_gui.vcxproj]
+  (compiling source file '../src/gui/EncodingVisualizerWidget.cpp')
+      C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\src\controller\CompressionController.h(13,8):
+      see declaration of 'CodeTableEntry'
+  
+  qrc_gui_resources.cpp
+  mocs_compilation_Release.cpp
+C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\src\gui\EncodingVisualizerWidget.h(16,7): warning C4099: 'CodeTableEntry': type name first seen using 'struct' now seen using 'class' [C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\build-gui-check\huffzip_gui.vcxproj]
+  (compiling source file 'huffzip_gui_autogen/mocs_compilation_Release.cpp')
+      C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\src\controller\CompressionController.h(13,8):
+      see declaration of 'CodeTableEntry'
+  
+C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\src\gui\EncodingVisualizerWidget.h(37,61): warning C4099: 'CodeTableEntry': type name first seen using 'struct' now seen using 'class' [C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\build-gui-check\huffzip_gui.vcxproj]
+  (compiling source file 'huffzip_gui_autogen/mocs_compilation_Release.cpp')
+      C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\src\controller\CompressionController.h(13,8):
+      see declaration of 'CodeTableEntry'
+  
+  Generating Code...
+MainWindow.obj : error LNK2019: unresolved external symbol "public: void __cdecl EncodingVisualizerWidget::startEncodingFromCodeTable(class std::vector<struct CodeTableEntry,class std::allocator<struct CodeTableEntry> > const &)" (?startEncodingFromCodeTable@EncodingVisualizerWidget@@QEAAXAEBV?$vector@UCodeTableEntry@@V?$allocator@UCodeTableEntry@@@std@@@std@@@Z) referenced in function "private: void __cdecl MainWindow::loadCompressionResult(class std::shared_ptr<struct CompressionResult> const &)" (?loadCompressionResult@MainWindow@@AEAAXAEBV?$shared_ptr@UCompressionResult@@@std@@@Z) [C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\build-gui-check\huffzip_gui.vcxproj]
+C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\build-gui-check\Release\huffzip_gui.exe : fatal error LNK1120: 1 unresolved externals [C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\build-gui-check\huffzip_gui.vcxproj]

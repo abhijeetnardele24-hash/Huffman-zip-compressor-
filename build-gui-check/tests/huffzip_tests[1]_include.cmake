@@ -1,0 +1,5 @@
+if(EXISTS "C:/Users/Abhijeet Nardele/OneDrive/Desktop/COURSE PROJECTS/DS CP/build-gui-check/tests/huffzip_tests[1]_tests.cmake")
+  include("C:/Users/Abhijeet Nardele/OneDrive/Desktop/COURSE PROJECTS/DS CP/build-gui-check/tests/huffzip_tests[1]_tests.cmake")
+else()
+  add_test(huffzip_tests_NOT_BUILT huffzip_tests_NOT_BUILT)
+endif()

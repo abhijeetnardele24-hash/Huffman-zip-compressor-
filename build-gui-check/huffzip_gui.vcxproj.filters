@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\build-gui-check\huffzip_gui_autogen\mocs_compilation_Debug.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\src\gui_main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\src\gui\MainWindow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\src\gui\FilePanel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\src\gui\StatsPanel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\src\gui\CodeTableWidget.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\src\gui\RatioChartWidget.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\src\gui\HistoryPanel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\src\gui\StepControlPanel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\src\gui\TreeVisualizerWidget.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\src\gui\AnimationEngine.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\src\gui\EncodingVisualizerWidget.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\build-gui-check\huffzip_gui_autogen\MXUWEOXILK\qrc_gui_resources.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\build-gui-check\huffzip_gui_autogen\mocs_compilation_Release.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\build-gui-check\huffzip_gui_autogen\mocs_compilation_MinSizeRel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\build-gui-check\huffzip_gui_autogen\mocs_compilation_RelWithDebInfo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\build-gui-check\CMakeFiles\5dae103513ca615477bb7a400298643c\qrc_gui_resources.cpp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\Abhijeet Nardele\OneDrive\Desktop\COURSE PROJECTS\DS CP\src\gui\gui_resources.qrc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{851AE660-A5DA-37D5-8420-E89184857DB6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{FDA2C8F2-A1F1-3692-B579-137944C4EDBF}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

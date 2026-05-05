@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/Abhijeet Nardele/OneDrive/Desktop/COURSE PROJECTS/DS CP/build-gui-check/cmake_install.cmake",
+		"C:/Users/Abhijeet Nardele/OneDrive/Desktop/COURSE PROJECTS/DS CP/build-gui-check/tests/cmake_install.cmake",
+		"C:/Users/Abhijeet Nardele/OneDrive/Desktop/COURSE PROJECTS/DS CP/build-gui-check/_deps/googletest-build/cmake_install.cmake",
+		"C:/Users/Abhijeet Nardele/OneDrive/Desktop/COURSE PROJECTS/DS CP/build-gui-check/_deps/googletest-build/googlemock/cmake_install.cmake",
+		"C:/Users/Abhijeet Nardele/OneDrive/Desktop/COURSE PROJECTS/DS CP/build-gui-check/_deps/googletest-build/googletest/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
